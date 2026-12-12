@@ -29,3 +29,9 @@ node_modules/
 dist/
 *.tsbuildinfo
 .env
+
+*.d.ts
+*.d.ts.map
+*.js.map
+*.js
+*.md
